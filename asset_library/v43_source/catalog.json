@@ -1,0 +1,709 @@
+[
+  {
+    "name": "vault-corner",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-corner/v1/lod0.glb"
+  },
+  {
+    "name": "vault-doorway",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-doorway/v1/lod0.glb"
+  },
+  {
+    "name": "vault-end-wall",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-end-wall/v1/lod0.glb"
+  },
+  {
+    "name": "vault-floor",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-floor/v1/lod0.glb"
+  },
+  {
+    "name": "vault-pillar",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-pillar/v1/lod0.glb"
+  },
+  {
+    "name": "vault-room",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-room/v1/lod0.glb"
+  },
+  {
+    "name": "vault-stairs",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-stairs/v1/lod0.glb"
+  },
+  {
+    "name": "vault-wall",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vault-wall/v1/lod0.glb"
+  },
+  {
+    "name": "velvet-queue-rope",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/velvet-queue-rope/v1/lod0.glb"
+  },
+  {
+    "name": "vermilion-arched-garden-bridge",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vermilion-arched-garden-bridge/v1/lod0.glb"
+  },
+  {
+    "name": "vertical-sign-box-short",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vertical-sign-box-short/v1/lod0.glb"
+  },
+  {
+    "name": "vertical-sign-tower-led",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vertical-sign-tower-led/v1/lod0.glb"
+  },
+  {
+    "name": "vertical-sign-tower-medium",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vertical-sign-tower-medium/v1/lod0.glb"
+  },
+  {
+    "name": "vertical-sign-tower-tall",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vertical-sign-tower-tall/v1/lod0.glb"
+  },
+  {
+    "name": "viking-longship",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/viking-longship/v1/lod0.glb"
+  },
+  {
+    "name": "village-church",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/village-church/v2/lod0.glb"
+  },
+  {
+    "name": "village-house",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/village-house/v2/lod0.glb"
+  },
+  {
+    "name": "village-shop",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/village-shop/v2/lod0.glb"
+  },
+  {
+    "name": "village-well",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/village-well/v1/lod0.glb"
+  },
+  {
+    "name": "vine-swag",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vine-swag/v1/lod0.glb"
+  },
+  {
+    "name": "vintage-prop-fighter",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/vintage-prop-fighter/v1/lod0.glb"
+  },
+  {
+    "name": "violet-crystal-cluster",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/violet-crystal-cluster/v1/lod0.glb"
+  },
+  {
+    "name": "violet-potion-flask",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/violet-potion-flask/v1/lod0.glb"
+  },
+  {
+    "name": "walk-in-cooler",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/walk-in-cooler/v1/lod0.glb"
+  },
+  {
+    "name": "walk-signal",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/walk-signal/v1/lod0.glb"
+  },
+  {
+    "name": "wall-cable-bundle-long",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-cable-bundle-long/v1/lod0.glb"
+  },
+  {
+    "name": "wall-cable-bundle-short",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-cable-bundle-short/v1/lod0.glb"
+  },
+  {
+    "name": "wall-clock",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-clock/v1/lod0.glb"
+  },
+  {
+    "name": "wall-exhaust-fan",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-exhaust-fan/v1/lod0.glb"
+  },
+  {
+    "name": "wall-lever",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-lever/v1/lod0.glb"
+  },
+  {
+    "name": "wall-power-socket",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-power-socket/v1/lod0.glb"
+  },
+  {
+    "name": "wall-torch-bracket",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wall-torch-bracket/v1/lod0.glb"
+  },
+  {
+    "name": "walnut-ceiling-fan",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/walnut-ceiling-fan/v1/lod0.glb"
+  },
+  {
+    "name": "wardrobe",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wardrobe/v2/lod0.glb"
+  },
+  {
+    "name": "warehouse",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/warehouse/v2/lod0.glb"
+  },
+  {
+    "name": "wash-bottle",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wash-bottle/v1/lod0.glb"
+  },
+  {
+    "name": "washing-machine",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/washing-machine/v1/lod0.glb"
+  },
+  {
+    "name": "waste-bin",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/waste-bin/v1/lod0.glb"
+  },
+  {
+    "name": "watchtower-scrap",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/watchtower-scrap/v1/lod0.glb"
+  },
+  {
+    "name": "water-lily-pads",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/water-lily-pads/v1/lod0.glb"
+  },
+  {
+    "name": "water-tower",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/water-tower/v2/lod0.glb"
+  },
+  {
+    "name": "watering-can",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/watering-can/v1/lod0.glb"
+  },
+  {
+    "name": "watermill",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/watermill/v2/lod0.glb"
+  },
+  {
+    "name": "wayside-shrine",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wayside-shrine/v1/lod0.glb"
+  },
+  {
+    "name": "weathered-doric-column",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/weathered-doric-column/v1/lod0.glb"
+  },
+  {
+    "name": "weathered-ionic-column",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/weathered-ionic-column/v1/lod0.glb"
+  },
+  {
+    "name": "weathered-ledger-gravestone",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/weathered-ledger-gravestone/v1/lod0.glb"
+  },
+  {
+    "name": "weathered-pointed-top-gravestone",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/weathered-pointed-top-gravestone/v1/lod0.glb"
+  },
+  {
+    "name": "weathered-round-top-gravestone",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/weathered-round-top-gravestone/v1/lod0.glb"
+  },
+  {
+    "name": "weathered-stone-cross-gravestone",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/weathered-stone-cross-gravestone/v1/lod0.glb"
+  },
+  {
+    "name": "wheel-gun",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "source": "1/wheel-gun/v1/lod0.glb"
+  }
+]

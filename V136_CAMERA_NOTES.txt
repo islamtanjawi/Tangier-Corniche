@@ -1,0 +1,3 @@
+V136 Camera Comfort
+Near-plane adaptive collision sphere (vertical FOV), independent vertical smoothing on foot, automatic pitch recovery after manual orbit timeout while driving, reverse state reset on entry/reset.
+214 Python reference calculations passed. Godot runtime not available; no visual or engine validation. No assets changed.

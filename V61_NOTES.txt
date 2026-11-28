@@ -1,0 +1,1 @@
+V61: anticipatory corner speed for existing traffic paths. Source assets quarantined; no new traffic signals. No Godot runtime test.

@@ -1,0 +1,124 @@
+{
+  "assets": [
+    {
+      "path": "assets/human.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": false
+    },
+    {
+      "path": "assets/production/npc_forest.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": true
+    },
+    {
+      "path": "assets/production/npc_sand.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": true
+    },
+    {
+      "path": "assets/production/npc_burgundy.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": true
+    },
+    {
+      "path": "assets/production/npc_charcoal.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": true
+    },
+    {
+      "path": "assets/production/npc_olive.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": true
+    },
+    {
+      "path": "assets/production/npc_navy.glb",
+      "license_metadata": "CC0 1.0, https://tevy.dev",
+      "animations": [
+        "idle",
+        "look_around",
+        "walk",
+        "wave",
+        "jog_procedural",
+        "jump_procedural",
+        "impact_brace_procedural"
+      ],
+      "required_extensions": [
+        "KHR_texture_basisu"
+      ],
+      "vertex_colors": true
+    }
+  ],
+  "limitations": "Godot runtime not available. KHR_texture_basisu required by all seven assets; actual import compatibility unverified. No new models."
+}

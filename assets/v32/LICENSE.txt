@@ -1,0 +1,1 @@
+All five supplied GLB files contain asset.copyright: CC0 1.0, https://tevy.dev. Original files preserved.

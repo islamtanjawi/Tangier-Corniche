@@ -1,0 +1,1 @@
+V135: Moving-vehicle gate, entry-face normal and normal closing speed for pedestrian contacts. Existing animation and police reporting retained. 96 Python reference cases passed; Godot runtime not available. No assets changed.

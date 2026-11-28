@@ -1,0 +1,11 @@
+import numpy as np, json, struct,glob,os
+from pathlib import Path
+base=str(Path(__file__).resolve().parents[2] / 'assets/geography'); meta=json.load(open(base+'/metadata.json')); data=bytearray(); doc={'asset':{'version':'2.0','generator':'Tangier OSM mesh builder'},'scene':0,'scenes':[{'nodes':[]}],'nodes':[],'meshes':[],'bufferViews':[],'accessors':[],'buffers':[],'materials':[]}
+colors={'land':'b4b5a0','grass':'849766','sand':'e6cc95','road':'515c62','walk':'ded6c4','roof':'a69a89','facade0':'c9b49c','facade1':'d7c7b6','facade2':'b9b3a8','facade3':'e1d6c5','windows':'344c5a'}
+def accessor(a,typ):
+ a=np.ascontiguousarray(a); offset=len(data); data.extend(a.tobytes()); vi=len(doc['bufferViews']);doc['bufferViews'].append({'buffer':0,'byteOffset':offset,'byteLength':a.nbytes,'target':34962}); i=len(doc['accessors']); d={'bufferView':vi,'componentType':5126,'count':len(a),'type':typ};
+ if typ=='VEC3': d.update(min=a.min(axis=0).tolist(),max=a.max(axis=0).tolist())
+ doc['accessors'].append(d);return i
+for k in meta['surfaces']:
+ path=base+'/'+k+'.json'; v=np.array(json.load(open(path)),dtype=np.float32).reshape(-1,3,3)[:,[0,2,1],:]; n=np.cross(v[:,1]-v[:,0],v[:,2]-v[:,0]); l=np.linalg.norm(n,axis=1); mask=l>1e-7;v=v[mask];n=n[mask]/l[mask,None]; normals=np.repeat(n,3,axis=0).astype('float32');v=v.reshape(-1,3);i=len(doc['nodes']);doc['nodes'].append({'name':k,'mesh':i});doc['scenes'][0]['nodes'].append(i);c=colors[k];doc['materials'].append({'name':k,'pbrMetallicRoughness':{'baseColorFactor':[int(c[j:j+2],16)/255 for j in (0,2,4)]+[1],'metallicFactor':.15 if k=='windows' else 0,'roughnessFactor':.28 if k=='windows' else .85}});doc['meshes'].append({'name':k,'primitives':[{'attributes':{'POSITION':accessor(v,'VEC3'),'NORMAL':accessor(normals,'VEC3')},'material':i}]});os.remove(path)
+doc['buffers']=[{'byteLength':len(data)}]; j=json.dumps(doc,separators=(',',':')).encode();j+=b' '*((-len(j))%4);data+=b'\0'*((-len(data))%4);f=open(base+'/tangier.glb','wb');f.write(struct.pack('<4sII',b'glTF',2,12+8+len(j)+8+len(data)));f.write(struct.pack('<I4s',len(j),b'JSON'));f.write(j);f.write(struct.pack('<I4s',len(data),b'BIN\0'));f.write(data);f.close();print('GLB',os.path.getsize(base+'/tangier.glb'))

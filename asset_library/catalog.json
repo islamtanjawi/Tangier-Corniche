@@ -1,0 +1,74 @@
+{
+  "wildflower-patch": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  "wooden-chair": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  "wooden-crate": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  "wooden-footbridge": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  "wooden-jetty": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  "workshop-building": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  }
+}

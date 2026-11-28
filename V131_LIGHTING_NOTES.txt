@@ -1,0 +1,1 @@
+V131: continuous coastal twilight horizon tint, gradual solar and lunar transitions, version labels. 4323 Python reference samples passed; Godot runtime not tested. Human assets unchanged.

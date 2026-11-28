@@ -1,0 +1,1 @@
+Renderer-aware environment and quality menu; desktop Forward+ retained. CI import pipeline failure propagation and export size logging. No runtime test available.

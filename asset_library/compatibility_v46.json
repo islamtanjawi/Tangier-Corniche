@@ -1,0 +1,519 @@
+[
+  {
+    "path": "asset_library/v41_source/weight-bench.glb.source",
+    "bytes": 488484,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wheat-patch.glb.source",
+    "bytes": 905536,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wheel-balancer-with-wheel.glb.source",
+    "bytes": 2674020,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wheel-loader.glb.source",
+    "bytes": 2504072,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wheelbarrow.glb.source",
+    "bytes": 476492,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wheelchair.glb.source",
+    "bytes": 3356884,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-data-outlet.glb.source",
+    "bytes": 38888,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-display-plinth.glb.source",
+    "bytes": 136320,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-double-light-switch.glb.source",
+    "bytes": 48484,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-double-wall-socket.glb.source",
+    "bytes": 44972,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-enamel-mug.glb.source",
+    "bytes": 47072,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-kitchen-wall-cabinet-2.glb.source",
+    "bytes": 62328,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-kitchen-wall-cabinet.glb.source",
+    "bytes": 62332,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-light-switch.glb.source",
+    "bytes": 48592,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-panel-radiator.glb.source",
+    "bytes": 165840,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-paper-lantern-string.glb.source",
+    "bytes": 145728,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-roller-blind.glb.source",
+    "bytes": 57048,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-street-bollard.glb.source",
+    "bytes": 283152,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/white-wall-socket.glb.source",
+    "bytes": 42032,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wifi-router.glb.source",
+    "bytes": 161776,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/wind-turbine.glb.source",
+    "bytes": 1179792,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/winners-podium-stage.glb.source",
+    "bytes": 353928,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v41_source/winter-village-oil-painting.glb.source",
+    "bytes": 16217116,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/vertical-sign-box-short.glb.source",
+    "bytes": 77324,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/vertical-sign-tower-led.glb.source",
+    "bytes": 156044,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/vine-swag.glb.source",
+    "bytes": 361856,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/walk-signal.glb.source",
+    "bytes": 556868,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/wall-cable-bundle-long.glb.source",
+    "bytes": 197684,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/wall-cable-bundle-short.glb.source",
+    "bytes": 209024,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/wall-exhaust-fan.glb.source",
+    "bytes": 388732,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/warehouse.glb.source",
+    "bytes": 2612728,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/waste-bin.glb.source",
+    "bytes": 744688,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/water-lily-pads.glb.source",
+    "bytes": 783424,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/water-tower.glb.source",
+    "bytes": 2143916,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v43_source/wheel-gun.glb.source",
+    "bytes": 352636,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/track-footbridge.glb.source",
+    "bytes": 1514500,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/traffic-barrel.glb.source",
+    "bytes": 5907280,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/traffic-cone.glb.source",
+    "bytes": 475116,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/traffic-light.glb.source",
+    "bytes": 643256,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/traffic-signal-mast.glb.source",
+    "bytes": 1314020,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/transformer-utility-pole.glb.source",
+    "bytes": 12114004,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/tulip-cluster.glb.source",
+    "bytes": 177412,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/tunnel-portal.glb.source",
+    "bytes": 2134064,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/two-seat-restaurant-table.glb.source",
+    "bytes": 147428,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/two-tier-bicycle-rack.glb.source",
+    "bytes": 641436,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/umbrella-acacia.glb.source",
+    "bytes": 3125044,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  },
+  {
+    "path": "asset_library/v44_source/utility-pole.glb.source",
+    "bytes": 617064,
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "license": "CC0 1.0, https://tevy.dev",
+    "fallback_buffers": 1
+  }
+]

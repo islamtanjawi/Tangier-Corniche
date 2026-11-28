@@ -1,0 +1,3691 @@
+{
+  "models": 89,
+  "passed": 89,
+  "errors": [],
+  "meshopt_views": 1573,
+  "textures": 393,
+  "schemes": {
+    "2": 309,
+    "1": 84
+  },
+  "assets": [
+    {
+      "path": "asset_library/v41_source/weight-bench.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "weight_bench_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "weight_bench_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "weight_bench_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wheat-patch.glb.source",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "wheat_normal",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wheat_color_1024",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wheel-balancer-with-wheel.glb.source",
+      "meshopt_views": 14,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wheel-loader.glb.source",
+      "meshopt_views": 68,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tyre_color",
+          "width": 512,
+          "height": 128,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wheelbarrow.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "wheelbarrow0_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wheelbarrow0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wheelbarrow0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wheelchair.glb.source",
+      "meshopt_views": 33,
+      "textures": [
+        {
+          "name": "body_normal",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-data-outlet.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "data_outlet0_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "data_outlet0_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "data_outlet0_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-display-plinth.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "display-case-set_plinth_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "display-case-set_plinth_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "display-case-set_plinth_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-double-light-switch.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "double_light_switch0_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "double_light_switch0_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "double_light_switch0_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-double-wall-socket.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "double_socket0_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "double_socket0_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "double_socket0_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-enamel-mug.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "crockery0_normal",
+          "width": 160,
+          "height": 160,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "crockery0_orm",
+          "width": 160,
+          "height": 160,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "crockery0_color",
+          "width": 160,
+          "height": 160,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-kitchen-wall-cabinet-2.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "wall0_normal",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall0_orm",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall0_color",
+          "width": 384,
+          "height": 448,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-kitchen-wall-cabinet.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "wall0_normal",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall0_orm",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall0_color",
+          "width": 384,
+          "height": 448,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-light-switch.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "light_switch0_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "light_switch0_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "light_switch0_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-panel-radiator.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "panel_radiator0_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "panel_radiator0_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "panel_radiator0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-paper-lantern-string.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "lantern0_emit",
+          "width": 576,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "lantern0_normal",
+          "width": 576,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lantern0_orm",
+          "width": 576,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lantern0_color",
+          "width": 576,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-roller-blind.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "interior-fixtures0_normal",
+          "width": 208,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "interior-fixtures0_orm",
+          "width": 208,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "interior-fixtures0_color",
+          "width": 416,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-street-bollard.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "pedestrian_guardrail_normal",
+          "width": 480,
+          "height": 608,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pedestrian_guardrail_color",
+          "width": 480,
+          "height": 608,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pedestrian_guardrail_orm",
+          "width": 240,
+          "height": 304,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/white-wall-socket.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "single_socket0_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "single_socket0_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "single_socket0_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wifi-router.glb.source",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "wifi-router_normal_512",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wifi-router_color_512",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "wifi-router_orm_512",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/wind-turbine.glb.source",
+      "meshopt_views": 62,
+      "textures": [
+        {
+          "name": "concrete_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "concrete_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "grey_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "grey_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "paint_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "paint_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "paint_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/winners-podium-stage.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "winners-podium0_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winners-podium0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winners-podium0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v41_source/winter-village-oil-painting.glb.source",
+      "meshopt_views": 17,
+      "textures": [
+        {
+          "name": "winter_village_oil_painting_canvas_normal0",
+          "width": 4096,
+          "height": 2924,
+          "levels": 13,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_canvas_color0",
+          "width": 2048,
+          "height": 1464,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_canvas_orm0",
+          "width": 1024,
+          "height": 732,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_frame_normal0",
+          "width": 2048,
+          "height": 1152,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_frame_color0",
+          "width": 2048,
+          "height": 1152,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_frame_orm0",
+          "width": 1024,
+          "height": 576,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_linen_normal0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_linen_color0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_linen_orm0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_pine_normal0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_pine_color0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "winter_village_oil_painting_pine_orm0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/vertical-sign-box-short.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "signs0_emit",
+          "width": 480,
+          "height": 768,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "signs0_normal",
+          "width": 240,
+          "height": 384,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "signs0_orm",
+          "width": 240,
+          "height": 384,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "signs0_color",
+          "width": 480,
+          "height": 768,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/vertical-sign-tower-led.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "signs0_emit",
+          "width": 864,
+          "height": 992,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "signs0_normal",
+          "width": 432,
+          "height": 496,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "signs0_orm",
+          "width": 432,
+          "height": 496,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "signs0_color",
+          "width": 864,
+          "height": 992,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/vine-swag.glb.source",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "vine_swag_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "vine_swag_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/walk-signal.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "lamp_hand_emit",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_hand_base",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_walk_emit",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_walk_base",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "walk_signal_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "walk_signal_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "walk_signal_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/wall-cable-bundle-long.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "cable_bundle_long_nrm0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "cable_bundle_long_rough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/wall-cable-bundle-short.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "cable_bundle_short_nrm0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "cable_bundle_short_rough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/wall-exhaust-fan.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "wall_vent_fan_nrm0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "wall_vent_fan_rough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/warehouse.glb.source",
+      "meshopt_views": 135,
+      "textures": [
+        {
+          "name": "trim_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "trim_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "trim_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "apron_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "apron_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "apron_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall_warehouse_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall_warehouse_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "wall_warehouse_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roof_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roof_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "roof_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "floor_warehouse_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "floor_warehouse_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "floor_warehouse_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "liner_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "liner_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "liner_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "plinth_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "plinth_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "plinth_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "shutter_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "shutter_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "shutter_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_warehouse_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_warehouse_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "steel_warehouse_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/waste-bin.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "waste_bin_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "waste_bin_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "waste_bin_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/water-lily-pads.glb.source",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "lily_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lily_color_1024",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/water-tower.glb.source",
+      "meshopt_views": 15,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "brick_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "brick_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "brick_rough",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v43_source/wheel-gun.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "wheel_gun_normal",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wheel_gun_color",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wheel_gun_orm",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/track-footbridge.glb.source",
+      "meshopt_views": 27,
+      "textures": [
+        {
+          "name": "steel_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "deck_plate_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "deck_plate_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "deck_plate_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "concrete_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "concrete_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "concrete_orm",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roof_sheet_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roof_sheet_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roof_sheet_orm",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "banner_color",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "banner_orm",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "banner_back_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "banner_back_orm",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "grating_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "grating_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "grating_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "galvanized_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "galvanized_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "galvanized_orm",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/traffic-barrel.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "traffic_barrel_normal",
+          "width": 1984,
+          "height": 1600,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_barrel_color",
+          "width": 1984,
+          "height": 1600,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_barrel_orm",
+          "width": 1984,
+          "height": 1600,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/traffic-cone.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "traffic_cone_normal",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_cone_color",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_cone_orm",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/traffic-light.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "traffic_light_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_light_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_light_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/traffic-signal-mast.glb.source",
+      "meshopt_views": 10,
+      "textures": [
+        {
+          "name": "lamp_amber_emit",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_amber_base",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_green_emit",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_green_base",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_red_emit",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lamp_red_base",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_signal_mast_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_signal_mast_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "traffic_signal_mast_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/transformer-utility-pole.glb.source",
+      "meshopt_views": 19,
+      "textures": [
+        {
+          "name": "pole_hw_normal",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole_hw_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole_hw_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole_shaft_normal",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole_shaft_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole_shaft_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/tulip-cluster.glb.source",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "flowers_tulip_cluster_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "flowers_tulip_cluster_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/tunnel-portal.glb.source",
+      "meshopt_views": 41,
+      "textures": [
+        {
+          "name": "tunnel_concrete_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tunnel_concrete_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "tunnel_concrete_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall_panels_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wall_panels_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "wall_panels_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "road_asphalt_normal",
+          "width": 512,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "road_asphalt_color",
+          "width": 512,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "road_asphalt_orm",
+          "width": 256,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tunnel_galvanized_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tunnel_galvanized_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "tunnel_galvanized_orm",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "portal_concrete_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "portal_concrete_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "portal_concrete_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/two-seat-restaurant-table.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "table_20_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "table_20_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "table_20_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/two-tier-bicycle-rack.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "bicycle_parking_set_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "bicycle_parking_set_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "bicycle_parking_set_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "basket_wire",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/umbrella-acacia.glb.source",
+      "meshopt_views": 25,
+      "textures": [
+        {
+          "name": "acacia_bark_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "acacia_bark_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "acacia_leaves_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "acacia_leaves_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v44_source/utility-pole.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "pole0_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "pole0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/street-food-counter.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "tent0_emit",
+          "width": 448,
+          "height": 480,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "tent0_normal",
+          "width": 224,
+          "height": 240,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tent0_orm",
+          "width": 224,
+          "height": 240,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tent0_color",
+          "width": 448,
+          "height": 480,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/street-food-stall-cart.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "cart0_emit",
+          "width": 2048,
+          "height": 960,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "cart0_normal",
+          "width": 1024,
+          "height": 480,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "cart0_orm",
+          "width": 1024,
+          "height": 480,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "cart0_color",
+          "width": 2048,
+          "height": 960,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/street-gully-grate.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "drain_set_normal",
+          "width": 416,
+          "height": 608,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "drain_set_color",
+          "width": 416,
+          "height": 608,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "drain_set_orm",
+          "width": 208,
+          "height": 304,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/street-lamp.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "street_lamp_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "street_lamp_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "street_lamp_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/street-recycling-bin.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "vending_machine_bank_normal",
+          "width": 416,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "vending_machine_bank_color",
+          "width": 416,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "vending_machine_bank_orm",
+          "width": 208,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/sun-lounger.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "sun_lounger_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sun_lounger_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sun_lounger_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/supercar.glb.source",
+      "meshopt_views": 282,
+      "textures": [
+        {
+          "name": "paint_flake",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "occlusion",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "mesh_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "mesh_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "carbon_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "carbon_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "leather_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "quilt_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "quilt_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tire_normal",
+          "width": 512,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "brake_disc",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/supermarket-shell.glb.source",
+      "meshopt_views": 26,
+      "textures": [
+        {
+          "name": "store0_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "store0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "store0_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/suv.glb.source",
+      "meshopt_views": 92,
+      "textures": [
+        {
+          "name": "body_ao",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tire_normal",
+          "width": 256,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/telephone-booth.glb.source",
+      "meshopt_views": 13,
+      "textures": [
+        {
+          "name": "booth_frame_n",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "booth_frame_orm",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "booth_frame_c",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "booth_glass_c",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "booth_glass_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lights_emissive",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "lights_color",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "payphone_n",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "payphone_orm",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "payphone_c",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/temporary-mesh-fence-panel.glb.source",
+      "meshopt_views": 17,
+      "textures": [
+        {
+          "name": "galv_site-hoarding-kit_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "galv_site-hoarding-kit_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "galv_site-hoarding-kit_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_site-hoarding-kit_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "steel_site-hoarding-kit_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "steel_site-hoarding-kit_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rubber_site-hoarding-kit_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rubber_site-hoarding-kit_color",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rubber_site-hoarding-kit_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "mesh_site-hoarding-kit_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "mesh_site-hoarding-kit_color",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "mesh_site-hoarding-kit_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/through-wall-atm.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "atm_wall_emit0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "atm_wall_normal0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "atm_wall_orm0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "atm_wall_color0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/tow-truck.glb.source",
+      "meshopt_views": 94,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 1536,
+          "height": 1536,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "tyre_color",
+          "width": 512,
+          "height": 128,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v47_source/tower-crane.glb.source",
+      "meshopt_views": 29,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 4096,
+          "height": 4096,
+          "levels": 13,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/speed-limit-sign.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "speed_sign_face_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "speed_sign_face_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "speed_sign_face_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sign_metal_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sign_metal_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sign_metal_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/speedboat.glb.source",
+      "meshopt_views": 31,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/sport-motorcycle.glb.source",
+      "meshopt_views": 44,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 1536,
+          "height": 1536,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/square-hand-hole-cover.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "drain_set_normal",
+          "width": 448,
+          "height": 416,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "drain_set_color",
+          "width": 448,
+          "height": 416,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "drain_set_orm",
+          "width": 224,
+          "height": 208,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/stacked-terracotta-pots.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "alley_pots_normal",
+          "width": 288,
+          "height": 160,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "alley_pots_color",
+          "width": 288,
+          "height": 160,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "alley_pots_orm",
+          "width": 144,
+          "height": 80,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/station-entrance-canopy.glb.source",
+      "meshopt_views": 12,
+      "textures": [
+        {
+          "name": "nrm0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/steel-crowd-control-barrier.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "police_barricade_normal",
+          "width": 1824,
+          "height": 160,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "police_barricade_color",
+          "width": 1824,
+          "height": 160,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "police_barricade_orm",
+          "width": 912,
+          "height": 80,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/step-through-shopping-bicycle.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "bicycle_parking_set_normal",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "bicycle_parking_set_color",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "bicycle_parking_set_orm",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "basket_wire",
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/stepped-river-embankment-with-stairs.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "embank_leaves0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "embank0_normal",
+          "width": 1856,
+          "height": 960,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "embank0_orm",
+          "width": 1856,
+          "height": 960,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "embank0_color",
+          "width": 1856,
+          "height": 960,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/stone-wall.glb.source",
+      "meshopt_views": 4,
+      "textures": [
+        {
+          "name": "stone_wall_lod0_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "stone_wall_lod0_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "stone_wall_lod0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/stop-sign.glb.source",
+      "meshopt_views": 7,
+      "textures": [
+        {
+          "name": "stop_sign_face_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "stop_sign_face_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "stop_sign_face_orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sign_metal_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sign_metal_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "sign_metal_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v61_source/storefront-module.glb.source",
+      "meshopt_views": 10,
+      "textures": [
+        {
+          "name": "store0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "store0_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "store0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/road-bicycle.glb.source",
+      "meshopt_views": 53,
+      "textures": [
+        {
+          "name": "body_normal",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "body_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "rough0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/road-stud.glb.source",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "road_stud_normal",
+          "width": 704,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "road_stud_color",
+          "width": 704,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "road_stud_orm",
+          "width": 704,
+          "height": 736,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/road-worker.glb.source",
+      "meshopt_views": 10,
+      "textures": [
+        {
+          "name": "road-worker_normal0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "road-worker_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "road-worker_rough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/roller-blind.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "roller_blind0_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roller_blind0_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "roller_blind0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/rooftop-access-hatch.glb.source",
+      "meshopt_views": 9,
+      "textures": [
+        {
+          "name": "rooftop_props0_normal",
+          "width": 320,
+          "height": 384,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_orm",
+          "width": 320,
+          "height": 384,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_color",
+          "width": 320,
+          "height": 384,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/rooftop-air-handler.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "rooftop_props0_normal",
+          "width": 544,
+          "height": 416,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_orm",
+          "width": 544,
+          "height": 416,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_color",
+          "width": 544,
+          "height": 416,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/rooftop-guard-rail.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "rooftop_props0_normal",
+          "width": 96,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_orm",
+          "width": 96,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_color",
+          "width": 96,
+          "height": 128,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/rooftop-satellite-dish-small.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "rooftop_props0_normal",
+          "width": 224,
+          "height": 320,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_orm",
+          "width": 224,
+          "height": 320,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_color",
+          "width": 224,
+          "height": 320,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/rooftop-vent-stacks.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "rooftop_props0_normal",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_orm",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_color",
+          "width": 192,
+          "height": 224,
+          "levels": 8,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/v72_source/rooftop-water-tank.glb.source",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "rooftop_props0_normal",
+          "width": 320,
+          "height": 320,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_orm",
+          "width": 320,
+          "height": 320,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "rooftop_props0_color",
+          "width": 320,
+          "height": 320,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/wildflower-patch.glb",
+      "meshopt_views": 6,
+      "textures": [
+        {
+          "name": "wildflower_normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "wildflower_color_1024",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/wooden-chair.glb",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "chair0_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "chair0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "chair0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/wooden-crate.glb",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "crate0_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "crate0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "crate0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/wooden-footbridge.glb",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "footbridge0_normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "footbridge0_orm",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "footbridge0_color",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    },
+    {
+      "path": "asset_library/wooden-jetty.glb",
+      "meshopt_views": 5,
+      "textures": [
+        {
+          "name": "jetty0_normal",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "jetty0_orm",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "jetty0_color",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        }
+      ]
+    },
+    {
+      "path": "asset_library/workshop-building.glb",
+      "meshopt_views": 33,
+      "textures": [
+        {
+          "name": "fitnrm0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "fitcol0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "fitrough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "shellnrm0",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "vk_format": 0,
+          "supercompression": 2
+        },
+        {
+          "name": "shellcol0",
+          "width": 2048,
+          "height": 2048,
+          "levels": 12,
+          "vk_format": 0,
+          "supercompression": 1
+        },
+        {
+          "name": "shellrough0",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "vk_format": 0,
+          "supercompression": 2
+        }
+      ]
+    }
+  ]
+}

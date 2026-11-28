@@ -1,0 +1,1 @@
+ارفع جميع الملفات إلى مستودع GitHub على فرع main. اختر Settings > Pages > Source > GitHub Actions. ثم Actions > Build and deploy Tangier Web > Run workflow. نسخة الحاسوب لم تتغير. يتطلب البناء توفر Godot 4.7-stable وقوالبه. لم يتم تشغيل البناء هنا.

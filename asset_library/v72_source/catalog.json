@@ -1,0 +1,3299 @@
+[
+  {
+    "source": "1/road-bicycle/v1/lod0.glb",
+    "sha256": "8f8ce5470f74eb84fad9efacbdf1a9c78d17038d748333be5ba75f917ffddcd0",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/road-cutting/v1/lod0.glb",
+    "sha256": "e569edcdeea60931eb8afb07496c1f9bdfa2b2ca57340a287016bca2c4e5db4f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/road-stud/v1/lod0.glb",
+    "sha256": "9de7d8530c6a344540d472581c09d551305c57fc382181b68f518ec29172aa10",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/road-worker/v1/lod0.glb",
+    "sha256": "5848e10e10f67492467ac8186e99b95f40594e33966de255ed8a83192afd1ae5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 1,
+    "animations": 4,
+    "retained": true
+  },
+  {
+    "source": "1/roadside-diner/v2/lod0.glb",
+    "sha256": "1384cfca71740be76dc74e28a215a716d8ba37863dac1595b30a98771d48222d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roadside-motel/v2/lod0.glb",
+    "sha256": "a043c913f3d2b5d0990e59d4f50bf3b4719d820bb3ec76cd14ce24273636339b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roast-goose-platter/v1/lod0.glb",
+    "sha256": "dbc4f789a055314ab5a79e98818c9a902eab1f7a69e0bc377492c324b02277ee",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/robot-arm/v1/lod0.glb",
+    "sha256": "85c34e2335f648b5e2f619f2b777cef75b09a5aecfefe766e81b40b94e75f38c",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rock-outcrop/v1/lod0.glb",
+    "sha256": "e2391d6867fa95d98fbcea08f9c3141495946b528c3e19f2894332442f96f287",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roe-deer/v1/lod0.glb",
+    "sha256": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 1,
+    "animations": 4,
+    "retained": false
+  },
+  {
+    "source": "1/rolled-parchment-map/v1/lod0.glb",
+    "sha256": "afbaed8f8460f967445f655b10124009268a7ba9e5cc8012b8b95993182444f7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rolled-sleeping-bag/v1/lod0.glb",
+    "sha256": "18e07041cbc4456d2795e2022693edbe4406669544d8d2f049e2bad4c4ffd7a2",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rolled-teal-exercise-mat/v1/lod0.glb",
+    "sha256": "23bcf531a91648a7675d097a4803b61706f5c666e0fa42daeb149c4a16de2f83",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roller-blind/v1/lod0.glb",
+    "sha256": "1409c51ff7eb4cb6edd68eb9bc7e856c476a9ea2b4c858d22cae6ea828659df8",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rondel-dagger/v1/lod0.glb",
+    "sha256": "04073f42a878989fdebe2da2818eb801c1df8522688cdf8bbeca713ff80e34ad",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roof-prism-binoculars/v1/lod0.glb",
+    "sha256": "831c2304ca3149e0528dd8f9e8c87377d000154f870cd7c15924ec9d4659f09c",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roof-water-tower/v2/lod0.glb",
+    "sha256": "3b7bb8f240b1f5dc9879f149cd97c68b1574b3f7a53e0fbbc19141ef729ef909",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-access-hatch/v1/lod0.glb",
+    "sha256": "ff306768ecf9ec594ecbec702ebc710621faea9268fee1c21ce79bd8cf0f03a9",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rooftop-air-handler/v1/lod0.glb",
+    "sha256": "32799e0f10276043bd1a9e35cb82520451712e0ccf66cf87c1f777ad1487cc68",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rooftop-cable-tray/v1/lod0.glb",
+    "sha256": "ed051a9fdac28e6766fdfa458e09ef90ec551152575c7d95259dfdce8b678fbd",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-condenser-pair/v1/lod0.glb",
+    "sha256": "553c1b86dfcede9d763dbf9fcf23cfb7a166bab19e992430209b9489923c2cbc",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-exhaust-fan/v1/lod0.glb",
+    "sha256": "c35cc2a08a1c26ed487ed52069c7689a257713a9117e7ea7bed4570c82aef1be",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-guard-rail/v1/lod0.glb",
+    "sha256": "e9660ffdee1078bd5a10653e927f74720ef10d8fd49d26cdbcc4b839d024b128",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rooftop-lift-motor-room/v1/lod0.glb",
+    "sha256": "044607b48398387a3fe2bd5d15cc29f6447976144530fb6cd40adbadeeb7e2a2",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-satellite-dish-large/v1/lod0.glb",
+    "sha256": "b9bd5c50dc0d4b467cd1765c275ae249f0714d1b11ae6a31c22316fc334dd466",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-satellite-dish-small/v1/lod0.glb",
+    "sha256": "22ae98a4d84ace9bb0f66c1a4b0b13889ba030cbee3483ec1c82db64728b14fe",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rooftop-sign-frame/v2/lod0.glb",
+    "sha256": "a953ad14e0b272fe67dc2466b65d88a49a4ad00c5bb3a56c9b158472629c0a02",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rooftop-vent-stacks/v1/lod0.glb",
+    "sha256": "38d6a3dcebc1e2690ba89ffb38b842b35165e7328592f18b096f261d4cedfe5a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rooftop-water-tank/v1/lod0.glb",
+    "sha256": "d17542f26b8715da4a2d07246af458e7e9fac73e5c57f2c212b49c641b0b771b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": true
+  },
+  {
+    "source": "1/rope-bridge/v1/lod0.glb",
+    "sha256": "dc5546dd72f495304db20fbcefb7aacf499b14e202ace36ef325c5f09cea760d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rotting-swamp-log/v1/lod0.glb",
+    "sha256": "713d3b4631702b02d3eb86c32d32f6c370dde981c94bb40bc0ce73ede85289ee",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-baler/v1/lod0.glb",
+    "sha256": "e38e90432aa8d2c6c50ce40cc743b44f15638c7d6a46b807ac28a0eab89f2b62",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-bath-rug/v1/lod0.glb",
+    "sha256": "a840e1c243af6e7cc5cd4840460de199318da0339f78ae1164e8f1288c71718c",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-bottom-flask/v1/lod0.glb",
+    "sha256": "c6d5fe447bf57f421ad2e75c77f3056bfb2ddb868b3ebe7ed4ea5b815f43d618",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-brass-mirror/v1/lod0.glb",
+    "sha256": "17bf65af6fdb0958079ae117cfba3356a4fdc1b6a59ed0324ea78019296d200d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-brilliant-diamond/v1/lod0.glb",
+    "sha256": "9d3df3df774c14e26b36b6678499befa9867e1a405f01402a57ffa1c478a98fd",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-concrete-bollard/v1/lod0.glb",
+    "sha256": "848410a2c623bb1eca3e838d0a5832e8d31a408719a9fa0e04fede0b44b7f849",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-jute-rug/v1/lod0.glb",
+    "sha256": "354af792dad08fd1a73221b1b6f5ad8f62ff7b5fef5223a4efe512b40f4ff4e0",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-shield/v1/lod0.glb",
+    "sha256": "ceac77ca8da1379d51f6065efe50c0ef2ee46b11c14c5a379c6f60334491fe43",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-steel-street-table/v1/lod0.glb",
+    "sha256": "ae454a0b158f4a66805e8fc18354375aa8e4b17d184e611a7bcc03fa378d5dfa",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-tower/v2/lod0.glb",
+    "sha256": "b4be06fde4e3eb458cf7008ab9bb7bd81314f8405cdf9fe6a99a74cfdb1e6ea3",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/round-velvet-cushion/v1/lod0.glb",
+    "sha256": "5bf4c2adc757aba3462962fcf1b04b5426f255cf190b81a8bbeaa782e690278b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roundabout-ahead-sign/v1/lod0.glb",
+    "sha256": "3d382efa3ee58d7772c97645ab456c5d06a64fcba4f14776b1d0751b274e87ce",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/roundpole-fence/v1/lod0.glb",
+    "sha256": "1d046d37bdaea1f1794de77ca1ed9365ff7c934f672403f9348d844616906c35",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rowan/v1/lod0.glb",
+    "sha256": "c336865012797f9c59f0455704f6f562fd19d2313334c44e8b923c1892133ca7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rowboat/v1/lod0.glb",
+    "sha256": "a31e3d867dd98a7b0bebfc88dc08982229ef5280deab003750f6678e0ebc9764",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rubber-medicine-ball/v1/lod0.glb",
+    "sha256": "c38ba994d15d9ba64a05dc4969df9b13d7083c7bb766d86701a99f75af8b0b1e",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rubble-heap-large/v1/lod0.glb",
+    "sha256": "ede8a45033bea0d4254e5631b4f61fe213b414335c40b6ff61caddd133dcb192",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rubble-heap-medium/v1/lod0.glb",
+    "sha256": "b4a00a4a16cbf13eff2982df6f4facd6601eb37103901ebd70ecfe460dc929fe",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rubble-heap-small/v1/lod0.glb",
+    "sha256": "5a4cb1182ba6086d09c885201aeb9fe986b632b25f1186185eda23668dbab479",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rubble-pile-asteroid/v1/lod0.glb",
+    "sha256": "9e6c33e483a48c9bcbcc18f2fae4dacf58418d1363747879e78485e75247f4e8",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/ruined-apartment-shell/v2/lod0.glb",
+    "sha256": "85246c36f26f7a03692e15d30afab5d8a6db601c8b82c49731eb81f8e4b398f6",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/ruined-colonnade/v1/lod0.glb",
+    "sha256": "bcd320f14a52091228cd83ade074d12cb5b419e24d0d3ae439e003144932d030",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/rumpled-single-bed/v1/lod0.glb",
+    "sha256": "649ddbc255f49725f23b78b2400b084335e14ba98f6fe65e56a6952ad66e4414",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/russet-pear/v1/lod0.glb",
+    "sha256": "f237fcf48072ac03dd75ec5105b86b7d269fc10ed61d2ffd7c060b7df6313890",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sack-of-presents/v1/lod0.glb",
+    "sha256": "f6fda9e7dad348722c77812809b81cbbb17cddd7818c4f6997683e50f4c43cc0",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/safety-glasses/v1/lod0.glb",
+    "sha256": "bf06db73ab9855228defc89c0c92c5de1c2037143b794c10728f16b60c965ec2",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sage-ceramic-toothbrush-cup/v1/lod0.glb",
+    "sha256": "ada65763382fac8efa9ff4b18b8ffc669e6cbfd7520ddf27d20361b798c3c07c",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sage-linen-cushion/v1/lod0.glb",
+    "sha256": "70d7ccfdc50248c8b65f863300a2b8d2849b5dd8a4ab6b21d36dbae56cf9e94d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sage-stand-mixer/v1/lod0.glb",
+    "sha256": "be0fdfc23164c592599690f3351b8a69447464648b66ce589fed82d2ad50f481",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/saguaro-cactus-giant/v1/lod0.glb",
+    "sha256": "9383b4ebba8af483749434d52a0cc266b3034df613d4dda80f0d100b36635702",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/saguaro-cactus-young/v1/lod0.glb",
+    "sha256": "c0a19b1d0dd9a4738a986f67cf9bc7ba11d61641f5b0c98bc1e020264de95a29",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sailing-yacht/v1/lod0.glb",
+    "sha256": "67f96c2fafba81596b38d88f5d93fe7667ea6c0a2170f058b2b42df05f83705f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/salvage-tyre-stack/v1/lod0.glb",
+    "sha256": "7c27769f22fd538a4f35e9bcc62b2e43809a1cd4221a6331acc6928a41bd6126",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/salvage-workbench/v1/lod0.glb",
+    "sha256": "72218c0ea5614a6b63f293ae474cd57c30d14c96b595c2669aefa2dd8772d2d2",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sandbag-firing-position/v1/lod0.glb",
+    "sha256": "53028970a3f49d1f48b60a73263bd2ee5c54a2f4c6c95ab1a23f0c3c1cd90950",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sandbag-wall-corner/v1/lod0.glb",
+    "sha256": "423ba5cfcde050f6cbf6d8c440fc92856ff94090ce2a54c7d050315f71bf1eb6",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sandbag-wall-curved/v1/lod0.glb",
+    "sha256": "ad210d2d6996ada4c8a3ba4617575f0673bdafbbe010e0a1efe543a62dccb3d1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sandbag-wall-straight/v1/lod0.glb",
+    "sha256": "ba398ec4d225f83a0f6713327e11e282dd526ce6a75cf0abf784e083d0db0bda",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sandstone-river-stone/v1/lod0.glb",
+    "sha256": "4d29efa5fa7e5fdf8bef4164866b3a7027846d48a4b9607786cd5b0450cbf620",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sanke-koi/v1/lod0.glb",
+    "sha256": "3df008e2df3480e6a217ff96bf3c1568673b49e77560b70de111ee40aa67db61",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/santa/v1/lod0.glb",
+    "sha256": "347e0c5da6aab20c9e5f453f24e038d2949d73da3a1896370ecb1bef36eec346",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 1,
+    "animations": 4,
+    "retained": false
+  },
+  {
+    "source": "1/sauna/v2/lod0.glb",
+    "sha256": "cf2c764567b74b09c5a3994390e625e45b71888632ad758f0e193d826b1c08f3",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/savanna-grass-patch/v1/lod0.glb",
+    "sha256": "57c9243786e39d011f656354e842cdf2f97e0528d1b32ced7c2649e045b76114",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/savanna-thornbush/v1/lod0.glb",
+    "sha256": "72bcaaadbbbf2a4d050d8cb476a3b67f3e7998ea1e51bf6cacc0b8f8aa71d08b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scaffolding-boarded-lift/v1/lod0.glb",
+    "sha256": "57b6ebf66ba05d04830064067bbf9a505012753fb419b830ec45f60552b4d56e",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scaffolding-corner-bay/v1/lod0.glb",
+    "sha256": "a0923c7e209642bbd5aca43594d9cd2b2237065cfb3fec74b66a028bc52d5ee3",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scaffolding-debris-netting-panel/v1/lod0.glb",
+    "sha256": "011fb8b772eab6f4080a177570c3ac29dd436b7dde7cec0afce0bb7818173839",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scaffolding-ground-bay/v1/lod0.glb",
+    "sha256": "fd5cddb20fa880330a48005ea256df1b8b88b0bcf1497ca7b541e4e98e0a6e8f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scaffolding-ladder-bay/v1/lod0.glb",
+    "sha256": "31bfa71d9061c5812aefe09873ab3c00fd010005bc4c0ca05b71f5703871bf07",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scaffolding-loading-bay/v1/lod0.glb",
+    "sha256": "82b7320be67952c7c309ecabfab648b9dce02b337f08a62526a9990a73860fe3",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scarecrow/v1/lod0.glb",
+    "sha256": "4db7722f6d714f6970f601defab84ee0ac9167c0456f048f6d4c71f3d9584fa9",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scholars-writing-desk/v1/lod0.glb",
+    "sha256": "2137f07c8e000cba0efe1bf3276c3278975b428d5a248573ce46ef5b25dea8a5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/school-building/v1/lod0.glb",
+    "sha256": "2abac3663b440825da420cd0fcc2992a79194c3cd6d1701cd747588f1232b6db",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/school-corridor-double-doors/v1/lod0.glb",
+    "sha256": "0a3f70ea0a693f10acbe380c302782d2d71255b90512ba0379735e190f1ca5db",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/school-corridor-lockers/v1/lod0.glb",
+    "sha256": "55cda94bd3ba1ec524fc34c56505491c7723217ab51dae70acc1747c9a9a3930",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/school-corridor-notice-boards/v1/lod0.glb",
+    "sha256": "9f202d44f367684d50928f90822e6e1c9a891731eae0aa745c05b715b8fa5e5f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/school-stair-core/v1/lod0.glb",
+    "sha256": "7474b6ba12fab7fad7971d9ff6b84868ea875af1e062b289436c060e08a5fcce",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-airlock/v2/lod0.glb",
+    "sha256": "4410c023443ac747ae98302e3a6043d4ac0e204c29e37dd4bfacdbcee703ac8b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-bridge-room/v2/lod0.glb",
+    "sha256": "4579803cd64aa9226c9d68cd6ea4cd739b68f10fbe390115a3e426caa4d551df",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-corridor-corner/v1/lod0.glb",
+    "sha256": "ef7238419343d18809c5ba341f469ab66f1bd49d14bf44e434dec5e3f0b124cb",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-corridor-cross/v1/lod0.glb",
+    "sha256": "a441afa2542f47e2bdcd20f77b984e25edea1158e0314c429cf7615b286f11c0",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-corridor-dead-end/v1/lod0.glb",
+    "sha256": "fd32d8d51a3516fd127b1db81c21cf30a5126c84f891d77e7ac155f64ec14ca4",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-corridor-door/v1/lod0.glb",
+    "sha256": "ae2428a7502deff402c203b66fcbe4ba8d73840e60136055ff32588bbddb7cb7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-corridor-straight/v1/lod0.glb",
+    "sha256": "2d9d124604a0d7826b88e3cf1fc7fc52538f6d07e46598ac0174b6d310b13e83",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-corridor-t-junction/v1/lod0.glb",
+    "sha256": "ac103600bab8407cfc0195966e2c6d4fa9452c0951d50c39be817aa420656dc1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-dropship/v1/lod0.glb",
+    "sha256": "a2bffbd0d5e5262cc7e4ea827ab3684fc22c6dca4836ecdd1c24e89c8a95c8bc",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-fighter/v1/lod0.glb",
+    "sha256": "6dd4c1f6ffa3292e37ca56c0bfd8cfb22ca35c4bd49de850ad3566c275fe1693",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-freighter/v1/lod0.glb",
+    "sha256": "053e9b6449b3544795b41b62f0623038bdecc8f4250ec4ae2db7a7c40fe666f1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-hangar/v2/lod0.glb",
+    "sha256": "f6eef55e0c96972ab5f0078568352ce7b48cc5faae65f294543da23114b40c67",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-reactor-room/v2/lod0.glb",
+    "sha256": "024ee9f4ef58417c17b456156ecc2ff5fbd746f1453a13e1429c8749d055478f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scifi-shuttle/v1/lod0.glb",
+    "sha256": "a4c00ffd3e6c8d8ca769f7be5be029057668b671f078645678b5af619fc966f7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scots-pine/v1/lod0.glb",
+    "sha256": "937d65ec30f47b72800e684d9cb1c1b4524bcfbb1bcd65bd4532c1e28dd47f7b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scramble-crossing-corner/v1/lod0.glb",
+    "sha256": "199efbea22f61043b09a7642aee075e6845f3a7205beefe06661a5dfc6ef43d5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scramble-crossing-junction-box/v1/lod0.glb",
+    "sha256": "34796aaeefe40345b8c0623c081d620bcaf16817260859f79336fb5e1acd5d7c",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scramble-crossing-zebra-arm/v1/lod0.glb",
+    "sha256": "b6e8a1c273b583af2d799d87cf2ce3d82d0c9c521d6ab381fbee641f425f7e79",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrap-metal-barricade-gate/v1/lod0.glb",
+    "sha256": "30f27a2fbf53effc3d654aae418ca23c206547cd2a7ef9d4f1f9e65d1d5940d9",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrap-shanty/v1/lod0.glb",
+    "sha256": "be31326d86981fc7b0297122179dea28efea19c442ac4910981209e3db72d95a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrap-wall-corner/v1/lod0.glb",
+    "sha256": "75e25a2d0b4659a5dbc1198e5031d3f7ad48c31ccb4fc08062ae7784645f7ed3",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrap-wall-gate/v1/lod0.glb",
+    "sha256": "3e3fb154d0feb460521c7f2dcc58e4a1dc4ab25b113869f7a371d46fbd781525",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrap-wall-lookout/v1/lod0.glb",
+    "sha256": "1e276a0e3f7c5fe7dadf6a666da08db1abf851bbc42bb3262503f50393c52085",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrap-wall-straight/v1/lod0.glb",
+    "sha256": "3816a1f75db15a442f760a65eb606a6cc80153cb35a11613e7225ca2b13d6fd1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scree-slope/v1/lod0.glb",
+    "sha256": "9c2e80868149008f9af13cdbe1c030551f9c99fd550e3e4c912dcae762ddfe7a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/scrying-orb-stand/v1/lod0.glb",
+    "sha256": "78fbcf5a7ced3ac73e448433bcb6a6db7a7a8e45855e7a44285d62ce12e8a241",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sea-anemone/v1/lod0.glb",
+    "sha256": "81f8b22d61fd7357c2d52556af3f687252fb7dae73d1a497f52959f6630a6d17",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sea-stack/v1/lod0.glb",
+    "sha256": "428c0d0dede09f175ce657d0009008dcbe399166333be5989443031436b04c34",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sea-turtle/v1/lod0.glb",
+    "sha256": "8932a28e5270bc216185de3dcd5df6ff2cca525bd4ba2e496101bc403dbf6daa",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 1,
+    "animations": 2,
+    "retained": false
+  },
+  {
+    "source": "1/seagrass-patch/v1/lod0.glb",
+    "sha256": "add91057e6e620a0c46e63404337ba71ccd4ee8afd49282bdc49f9e79778f0e5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sealed-parchment-scroll/v1/lod0.glb",
+    "sha256": "69f1e1eee3595688de81f62ec8df8b673d1550c05e593047da6fc489d2bbc2c4",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sedge-tuft/v1/lod0.glb",
+    "sha256": "c05b65f1bdb760be3cc20be8bf48e80f9fe443f68c8e504def748681488498c1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/semi-truck/v1/lod0.glb",
+    "sha256": "d3802b970402e6d834bfa13a12b906e4e60c93b619c9862df49e56b27c190f1f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sentry-turret/v1/lod0.glb",
+    "sha256": "b35eb06c589d1613cb9946df82a1ab4ec872b9ff19b951aab0f3aeb625b5cbd4",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/server-room/v1/lod0.glb",
+    "sha256": "6be54e57dcb4200cdc275bccc7748ac09feacf67dd0e2fd5306d78d2d4a617d6",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/service-droid/v1/lod0.glb",
+    "sha256": "ea1c1afe1583ff4573181fdd0f931ff5ea7d5f47c05b6ea32092f48a59e0fcac",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/service-pistol/v1/lod0.glb",
+    "sha256": "4c7b6a82595e94fad633a249c6eb3cc57724d7334d1fb14504f089baf7ab40a5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shaggy-area-rug/v1/lod0.glb",
+    "sha256": "ed01d54495d02f7ec384be135e2fed0daed9a4bad05c4606b6cfbc4d952d4f50",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sheep/v1/lod0.glb",
+    "sha256": "876dae14723dffdbd28e35479604d90724f54f730d8e9872823b52a98851228c",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 1,
+    "animations": 4,
+    "retained": false
+  },
+  {
+    "source": "1/sheepskin-rug/v1/lod0.glb",
+    "sha256": "3d8d6d4fea82cbdce1b7b3e230c5227ab656a0657b79fec6caf988d9dd1ea06a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sheer-linen-curtains-open/v1/lod0.glb",
+    "sha256": "5901f64893dea08dedbaa309ff629ae22d2cbf75e468e1339fe377d6396e4113",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sheriff-office/v1/lod0.glb",
+    "sha256": "85f06746bd5f7aa9ca6cd5e8cf2e252c62b44e7478f7b50acf7364bb6aa41bdc",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/ship-anchor/v1/lod0.glb",
+    "sha256": "c3a05760da45cac761f96d9c49d4df07c4f0db347c014a2f8013197c1257d8c4",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shipping-container-20ft/v1/lod0.glb",
+    "sha256": "54118cd808231ad256109d05c8c97ed4faee5a3cffe05cba9299bcb04686b901",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shipping-container-40ft/v1/lod0.glb",
+    "sha256": "6b5bf23a6a2c5b13f5ce6e260797ace71cc7ebcd81f8f6e7e322adabedc2775b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shipwreck-bow/v1/lod0.glb",
+    "sha256": "4db9f5ca7e07ff8109298e003b15f41e16cbd528aeda6b09dbe51326f95754fc",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shipwreck-midship/v1/lod0.glb",
+    "sha256": "701be521d29ac9b7cac30ab12d3c1e5e3a4434c8a80ef509e2fb6410911afa6d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shipwreck-stern/v1/lod0.glb",
+    "sha256": "21d5ea9c2d09c8969425520f739cc7a627a409fbd80734b51c72813a1a556321",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shore-stones/v1/lod0.glb",
+    "sha256": "b110bd6438e8cc72c18dcebfcfd52544440891948ea347e1e3d35b9829ec7c01",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/short-hanging-vine/v1/lod0.glb",
+    "sha256": "048b1ee6e6e6092025b93e71e18fd426f6f6f835a839dbad56ecc108efcf318f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/short-stone-lantern-on-rock/v1/lod0.glb",
+    "sha256": "de98c5319baefa75e622b4396fd4201d13b186e70858a72995c2621755c5a701",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/showa-koi/v1/lod0.glb",
+    "sha256": "8f27c68ae4bdd5a9c08eb3fd04e62bec88df308ac20de9b1d5915b1e784d0029",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shower-enclosure/v1/lod0.glb",
+    "sha256": "011cd61fe8266fa7e0a2b6a7dac02d79f5e5d11c7695cbfd2812781cc3119334",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/shrink-wrapped-cash-brick/v1/lod0.glb",
+    "sha256": "ecfc2dde91e1a60e71fb6375941732fafd14614c88c9356f83aef15abede964f",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/signal-box/v2/lod0.glb",
+    "sha256": "096088a4e8ee0f433e639955f349b6f725717ac0b73d3b98c9c45d762f5a3982",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/silage-bales/v2/lod0.glb",
+    "sha256": "2b823bf0fe9a5de9509c4417e363008e0950e2377910d8ba20ccf1fd4659fde6",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/silver-birch/v1/lod0.glb",
+    "sha256": "e12466d3c07083acdbb248b252b8129fb72808d4d2bf9d08580ff646ab34e44b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/silver-cup-trophy/v1/lod0.glb",
+    "sha256": "7d680033521d48e4c1e9b60d67c5315947aee94f2f2894130d38fc80c02ef5e9",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/single-traffic-mirror-post/v1/lod0.glb",
+    "sha256": "297d4e1dea685191e83f4d3fe67417696c27dbc550ee2d642d7bad62d3753969",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/site-cabins/v1/lod0.glb",
+    "sha256": "5ada9dcad9e419a0d51932fb490c2f55fe056383da8c931dd5a79cdd01760a98",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/site-hoarding-pedestrian-gate/v1/lod0.glb",
+    "sha256": "cf22f7dc218de3b427787f2463f2ba98984754374c06d50c58bc3f1e669d5cc1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/site-hoarding-vehicle-gate/v1/lod0.glb",
+    "sha256": "35e1400a2577b70c1b0f37a05393660675c862fdda844b5f67ae52d29f4bb3bd",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-bowl-corner/v1/lod0.glb",
+    "sha256": "8a87001d44d22a25179adac49ba273817902eea378ec28a7a73954190162622b",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-flat-rail/v1/lod0.glb",
+    "sha256": "1dfce09d27695118bf85d6e4a9e10128a1930d06274dfa159dd3a170b7076b38",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-funbox/v1/lod0.glb",
+    "sha256": "1fca6466577a7b736558553afaec6bffa42c989ad7e9618288319066b37d4756",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-half-pipe/v1/lod0.glb",
+    "sha256": "e9abe990079b94960d0e7f11b7ba47d5c5da0b08c964156107b391480f75fb29",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-helmet/v1/lod0.glb",
+    "sha256": "a8fc049a422652ebcaf0d949865181419af8be5dd4826eb869ea83dc21d3220e",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-quarter-pipe/v1/lod0.glb",
+    "sha256": "ca2e9db44eca25364de4311ece5b575f233e6705f514e6358927cae891dad4b7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skate-stair-set/v1/lod0.glb",
+    "sha256": "4c4f15497c2d7bf85511031fb0e4df82779ac2abf5c18114295e96ad415c4c90",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skeleton/v1/lod0.glb",
+    "sha256": "87f9f88bca06061afdea90922e8ec73da0e4ce677b74842e7dd98cae6e7e1788",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 1,
+    "animations": 4,
+    "retained": false
+  },
+  {
+    "source": "1/ski-boots/v1/lod0.glb",
+    "sha256": "41c19e6fd69f913b9dda06240bdb635e17d5cc317e34d8d037f38c0ab6e1536d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/ski-lodge/v1/lod0.glb",
+    "sha256": "d13b83f3e16d9932eccdefc5f2a102ada25eb11a9921e4d1fdd32ea7940877e6",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/ski-poles/v1/lod0.glb",
+    "sha256": "3afbbe11fa13e36fb2954b469faedd888c3316e8e9bc1a72df77f67a32e3f94e",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/skis-in-snow/v1/lod0.glb",
+    "sha256": "8e166a69cb50e88249270afa5402a2242825e96134adaf934b2593cef586aa03",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/slate-exercise-mat/v1/lod0.glb",
+    "sha256": "00b740e2f8e0a6fc224c24481a2633cc4a3800e09ac5f3d05cac86fb06af10d0",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sledgehammer/v1/lod0.glb",
+    "sha256": "152b9dd38856c04c018b989670fa5ccf940b0c5441953224c05121c298e5c8a5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sleigh/v1/lod0.glb",
+    "sha256": "29cc921da920b883eea2a449466ef78cc61e4ad7d0dacd0b550fb5597334a2c7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/small-granite-pebble/v1/lod0.glb",
+    "sha256": "c40c44ea65e9c7885242770ff761c41aa9e6455a0f5af7eb6510652632155863",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/small-metallic-asteroid/v1/lod0.glb",
+    "sha256": "1ab9921fe43507365148d4a7efbeda794df979340ec70c7e84ea37bc49babbb4",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/small-orange-pumpkin/v1/lod0.glb",
+    "sha256": "dc52a0d814efe30e2f5bffe4c99df20d1adc6382f6dd1157a56024c8b99daf7e",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/small-sandstone-pebble/v1/lod0.glb",
+    "sha256": "8214523302e7195076aef4ad48c040931c38403ffacadb43093ee32c38b123fb",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/small-stone-figure-red-bib/v1/lod0.glb",
+    "sha256": "97949305b27ac3eda363eaebde9fb7451129dc0fb8735b7dc57b693ace4ecd7e",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/small-white-pumpkin/v1/lod0.glb",
+    "sha256": "0e220d0f083c04573e62963c28e0777a03d42c040e6e2642ba97b3519bf036e1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/smart-speaker/v1/lod0.glb",
+    "sha256": "a9d2b820bb2a5a3ef52425d85988a6a23cbcc7f7a7af9380d473608ba38c0d5a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/smartphone/v1/lod0.glb",
+    "sha256": "9f9c02d87206947a692e5a66c7b8f66fe3bdbd44f345d5ac5af540b9500b75a1",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snake-plant-in-concrete-pot/v1/lod0.glb",
+    "sha256": "2103e70c25bca2899da5025e454056de2fdea75f07b23a65af2df2c4a42a4591",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snow-groomer/v1/lod0.glb",
+    "sha256": "7bf1d3a07fdf724a80919cf2d4b43adebb328c503ca733d75b24ffeda14301e6",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snow-marker-pole/v1/lod0.glb",
+    "sha256": "c017cd5260ce60595907f540f3b2bb1fc25f0ec3d1185d86eeb9acf1f3ab3f5a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snow-shovel/v1/lod0.glb",
+    "sha256": "83cf5f76c8b634b5232191b08af9b30d2d85d7210a9eb8528cf951d12a6e9b7a",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snow-viewing-stone-lantern/v1/lod0.glb",
+    "sha256": "5d5297425a67ef9bc26abe6b8527240527caf6a630279315236dfb8c421e0805",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowbank/v2/lod0.glb",
+    "sha256": "a9afaa067cd389d52d74a85aecd1e68d5803df38642d7bcaff29aac1bf38c8e5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowboard/v1/lod0.glb",
+    "sha256": "3ae411942572f6b90bc591b06ea30b1f79c95040170aa44003690340fa4e96c0",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowman/v1/lod0.glb",
+    "sha256": "f0b5d9e7df87bc135d416e5b8854e7cbb06bf50da27bf2d1ca7475509789c606",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowmobile/v1/lod0.glb",
+    "sha256": "c975abf25c935add40716fedb38b8c03a0ef38e59f4a46f2583bd35a110fac91",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowy-boulder/v1/lod0.glb",
+    "sha256": "208d9b92afe0059b3c9ec939a2dfa694299aa38fd4ad5241634c7d04d9d05037",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowy-pine/v1/lod0.glb",
+    "sha256": "2203f09ee2979f907f12f6f9d7bd4679b3cd56ec5f2506732f532bf55b2319c3",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/snowy-spruce/v1/lod0.glb",
+    "sha256": "924cb402e0efa5b0bb4cde841ee86b650e31a68a68c71464a153f2b15d7e4be7",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/soda-crate-pair/v1/lod0.glb",
+    "sha256": "09c330cab53c52f813347b6fa0f3dbf6670ae38907d15e7453d3517fce1bd3ca",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sofa/v1/lod0.glb",
+    "sha256": "e0c50a5dd203f3a2ca7947cd3b49e282cd2813dc903c77a66858563a09041cd5",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/solar-array-truss/v2/lod0.glb",
+    "sha256": "d838c85aa2c02e3c79ab41cae4e1d812f2a621fc4d14b27f83fe6a17b97b3fde",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/solar-farm-block/v2/lod0.glb",
+    "sha256": "e93bc51952d30981d89425f2fd18f3a7a777d264229a067c216c851175a79396",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sourdough-boule/v1/lod0.glb",
+    "sha256": "6c0c6fcab76ff9937e10e12e75e7dfc425036204f88ef106a168f0dbbefb7243",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/sourdough-half-loaf/v1/lod0.glb",
+    "sha256": "ae27aa366264f7f26a388fa64f410b81ffbfef43ded2e9208374cf16fa5fa0bd",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/space-station-airlock/v1/lod0.glb",
+    "sha256": "5037c90d614d53ffe5d725c59d67c239070ebde4a70aa6d8f52e457f87869d10",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/space-station-habitat-module/v1/lod0.glb",
+    "sha256": "e3035d65258b12db8ae43ba4115c1cb4c91afcc3924829235a3bd6a3c7cb4f3d",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  },
+  {
+    "source": "1/specimen-jar-shelf/v1/lod0.glb",
+    "sha256": "5eb3f4dab2e5fd745cefda99aff0636a646fc8d026e219d996c28536a6d0c1f4",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "required": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "skins": 0,
+    "animations": 0,
+    "retained": false
+  }
+]

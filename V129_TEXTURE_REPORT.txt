@@ -1,0 +1,1 @@
+V129: Texture preparation tools only. Seven actual GLBs share identical three KTX2 maps. Repack tested with synthetic PNGs at original dimensions; no real decoding or Godot import performed. Original assets unchanged. See tools/human_texture_bridge.py for usage. Requires Pillow for packing and an external KTX2 decoder. Never use synthetic test maps in game.

@@ -1,0 +1,1 @@
+Planar lane joins at route bends; capped miter 4.05 m, lane offset 2.7 m. Degenerate segments handled. Reference Python angular cases: 361. Godot runtime not tested. No asset changes.

@@ -1,0 +1,301 @@
+{
+  "weight-bench": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "244121ed2d8786e9ae308db4e66d2a1b8b7a92d2f7cf3e21a99ef3c4e635f0ae"
+  },
+  "wheat-patch": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "2566edcb112edf5546d502d8c18eefb3c4d35c1c8cae8c31e5b597de52a75c70"
+  },
+  "wheel-balancer-with-wheel": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "b516a00fc0f111f86997ecb969e9db031c52502c1faa3e533bbaa273fd45ebdd"
+  },
+  "wheel-loader": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "1d60cc6299f3cdf37c62a10faa8292c942e306f4fc1ba34a3e86ad23830b959b"
+  },
+  "wheelbarrow": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "cb0c3e4a324ec1da17137fde27c60d6f4c7bf42a92d5ec636d36b1aff9566805"
+  },
+  "wheelchair": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "27092ec48ef1958a4945a71b7fa47cc12986d2588788022470055f65f557da7f"
+  },
+  "white-data-outlet": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "a8f8a7dc3088df44ec92db244b4d6b271d2fdb54bb045e305aacdf80bcdceda9"
+  },
+  "white-display-plinth": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "a13e8cef472877e73947cb8352a9f589562dd955d36a0de31e7c08257e918c28"
+  },
+  "white-double-light-switch": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "8134397b24ec906682e48431692d101eeb370a0158ef5fd33ff18638c019b452"
+  },
+  "white-double-wall-socket": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "c0afd387dd7cf477b56510481238988d6a5826512029b5c84f4c074c752c1f09"
+  },
+  "white-enamel-mug": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "3d23411c4b7284a3534420b364e69a8162e4eed8b6b9ff35112b87b61aac69f2"
+  },
+  "white-kitchen-wall-cabinet": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "fb59bee501c1a68ea1280733ad8dff01392d66247eb38d189d809d2ba1828bf5"
+  },
+  "white-kitchen-wall-cabinet-2": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "0c729c8664fe43bf087ce8ca5080e60c937433f0cce33d41fef5bee85853e05e"
+  },
+  "white-light-switch": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "d41b689320d91ba3f42a4ea37d36cf61f98badd077819ae7e473e157d94f3e5a"
+  },
+  "white-panel-radiator": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "9fea338ca97ac4f1418d039206d4c15d3f235a295a1ad8e34fa7e3f2e00a3492"
+  },
+  "white-paper-lantern-string": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "f9a09cf173a60a0f9d34dbc604ce5bf48925c9ffa34da09bfd0a70698c516c1f"
+  },
+  "white-roller-blind": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "32b810fc1463a489e6929787d68575e313b41c7c8cb256f55ebb0bf37a493b6a"
+  },
+  "white-street-bollard": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "2b012af2d8537c381913bac9b927596842b3479d0545f55d39d1cb727a31b027"
+  },
+  "white-wall-socket": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "4a13737764984ef30ae6942b1603cb9d3a903a37b57bcde5e1de2c7f298e2bea"
+  },
+  "wifi-router": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "60e4896ac2967a2d923e536642b4cbc5b2ec54b87e6a50d8bfc31cd9ddf54bf2"
+  },
+  "wind-turbine": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "e8c204e92a0ce737fe8abca491befbd42bc454ea58f6adad13f69e7c017ef357"
+  },
+  "winners-podium-stage": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "9f6773be1d41faa50f5a2834d59f83fa775ad99eb5221f777ad8877acce8745e"
+  },
+  "winter-village-oil-painting": {
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ],
+    "sha256": "376f128ecdccfa57ea45deee1dbb77d9c8925c84e17f99e8af900c20d09d1da9"
+  }
+}

@@ -1,0 +1,1 @@
+V134: clear direction-change brake latch when returning to the current direction; collision speed history and bounded suspension impulse. Static and Python reference checks only; Godot not available. No asset changes.

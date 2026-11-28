@@ -1,0 +1,1 @@
+All five supplied GLB assets declare CC0 1.0, https://tevy.dev in their embedded asset metadata. Source: user uploads. https://creativecommons.org/publicdomain/zero/1.0/

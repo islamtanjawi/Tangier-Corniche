@@ -1,0 +1,1 @@
+V133: deterministic upper-floor window panes, three emissive tints, shared night toggle. Python reference pane counts: {15: 2336, 13: 3534, 14: 2324}. No Godot runtime test. Original geometry and assets unchanged.

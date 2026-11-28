@@ -1,0 +1,169 @@
+[
+  {
+    "source": "1/speed-limit-sign/v1/lod0.glb",
+    "path": "asset_library/v61_source/speed-limit-sign.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/speedboat/v1/lod0.glb",
+    "path": "asset_library/v61_source/speedboat.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/sport-motorcycle/v1/lod0.glb",
+    "path": "asset_library/v61_source/sport-motorcycle.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/square-hand-hole-cover/v1/lod0.glb",
+    "path": "asset_library/v61_source/square-hand-hole-cover.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/stacked-terracotta-pots/v1/lod0.glb",
+    "path": "asset_library/v61_source/stacked-terracotta-pots.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/station-entrance-canopy/v1/lod0.glb",
+    "path": "asset_library/v61_source/station-entrance-canopy.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/steel-crowd-control-barrier/v1/lod0.glb",
+    "path": "asset_library/v61_source/steel-crowd-control-barrier.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/step-through-shopping-bicycle/v1/lod0.glb",
+    "path": "asset_library/v61_source/step-through-shopping-bicycle.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/stepped-river-embankment-with-stairs/v1/lod0.glb",
+    "path": "asset_library/v61_source/stepped-river-embankment-with-stairs.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/stone-wall/v1/lod0.glb",
+    "path": "asset_library/v61_source/stone-wall.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/stop-sign/v1/lod0.glb",
+    "path": "asset_library/v61_source/stop-sign.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization",
+      "KHR_texture_basisu"
+    ]
+  },
+  {
+    "source": "1/storefront-module/v2/lod0.glb",
+    "path": "asset_library/v61_source/storefront-module.glb.source",
+    "asset": {
+      "generator": "tevy.dev",
+      "version": "2.0",
+      "copyright": "CC0 1.0, https://tevy.dev"
+    },
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ]
+  }
+]
