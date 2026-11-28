@@ -1,0 +1,1 @@
+V89: authored cars have rotating brake discs and non-rolling calipers, rougher tire material, and brake lamps updated each physics tick and reset on respawn. Imported full-car overrides remain unchanged. Godot runtime not tested.

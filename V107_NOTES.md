@@ -1,0 +1,1 @@
+V107: rain particle visibility bounds enlarged to cover full lifetime and camera movement; align particles to velocity; gradual emission intensity over approximately 2.22 seconds. Existing weather cutoff retained. Reference checks: vertical travel bound and ramp at 30/60/120/144 Hz. Godot runtime not available; no visual verification or new assets.

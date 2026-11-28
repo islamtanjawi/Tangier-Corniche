@@ -1,0 +1,1 @@
+V125: pedestrian contact sweep and avoidance prediction use relative vehicle/walker velocity. Godot runtime not tested. No assets or rendering settings changed.

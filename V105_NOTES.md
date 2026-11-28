@@ -1,0 +1,1 @@
+V105: AI front-wheel steering follows actual yaw rate, with bounded visual angle and frame-rate-independent yaw interpolation. Legacy two-point routes receive endpoint braking. No new assets. Offline checks only; Godot runtime unavailable.

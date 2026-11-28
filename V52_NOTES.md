@@ -1,0 +1,1 @@
+V52: blended world-space plaster projection and roughness, subtle fine plaster variation and low-elevation dirt, deterministic projecting window trim, denser balcony rails. Existing geographic opening positions unchanged. Procedural details are illustrative, not surveyed architecture. No Godot executable available; shader compilation, visuals and performance untested.

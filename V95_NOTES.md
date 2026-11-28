@@ -1,0 +1,1 @@
+V95: chase camera follows travel direction when reversing after manual orbit timeout. Traffic braking cannot accelerate toward a higher target; small target reductions use braking rate. No engine runtime test. Original assets retained.

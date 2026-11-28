@@ -1,0 +1,1 @@
+V123: adaptive traffic signal braking detection for speed and wet grip. Python reference checks: 12423. Godot runtime not tested. No new models.

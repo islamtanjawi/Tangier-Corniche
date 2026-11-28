@@ -1,0 +1,1 @@
+V98: world-projected asphalt normal detail using existing HQ normal texture; rain reduces micro-normal strength. No new models converted. Godot runtime and shader compilation not tested. Existing files retained.

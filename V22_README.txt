@@ -1,0 +1,1 @@
+V22: original synthesized WAV loops for engine, tires, surf, rain and pursuit sirens. No external recordings. Soundscape responds to speed, wetness, coast distance and pursuit state. Runtime not tested.

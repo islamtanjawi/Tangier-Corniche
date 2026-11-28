@@ -1,0 +1,1 @@
+V102: prevent held Space from triggering a jump on vehicle exit; idle playback no longer inherits slow locomotion or landing slowdown. Existing assets unchanged. Offline validation only; Godot runtime unavailable.

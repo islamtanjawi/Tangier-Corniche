@@ -1,0 +1,1 @@
+Rain-responsive geographic facade materials. 44541 Python reference cases passed. Godot shader compilation and visual tests not performed. No new models integrated.

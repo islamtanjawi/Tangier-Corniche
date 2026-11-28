@@ -1,0 +1,1 @@
+V115: overhead static-world ray for rain shelter, physics tick, fade; removes arbitrary Z cutoff. Existing particles may remain until lifetime expires. Global road wetness unchanged. Python reference fade checks: 5664. Godot runtime not tested.

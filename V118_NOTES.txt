@@ -1,0 +1,1 @@
+V118: reset lagged camera focus when a collision ray between actual and smoothed focus is blocked. Existing camera volume sweep retained. Static review only; Godot runtime unavailable. No new models integrated.

@@ -1,0 +1,2 @@
+V119 Stability
+Based on V118 Hotfix. Explicit float types for smoothstep expressions in weather and street lighting, and parking bay depth. Existing bay_x fix retained. Static review only; Godot unavailable. No new models.

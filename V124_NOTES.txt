@@ -1,0 +1,1 @@
+Police vehicle: three obstacle rays, wet-road braking distance, collision speed correction and brake lamp updates. Static and numerical checks only; Godot runtime not available.

@@ -1,0 +1,1 @@
+V106: Geographic equinox solar direction based on map latitude 35.7785; local solar time, approximate grid north. Correct east sunrise, southern noon sun and west sunset. Existing weather and quality settings retained. Python reference checks: 1440 unit vectors and cardinal/noon checks. Godot runtime not available; no visual verification or new assets.

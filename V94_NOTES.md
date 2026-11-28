@@ -1,0 +1,1 @@
+V94: procedural street lamp bases, collars, separate aligned metal housings and downward luminous lenses; bench seat fasteners. Existing mapped positions and assets retained. Offline checks only; Godot runtime unavailable.

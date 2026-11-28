@@ -1,0 +1,1 @@
+V104: camera ray and sphere sweep include vehicle collision layer 4 alongside world layer 1; exclude player always and controlled car only while driving. Preserve camera orientation when clearance collapses to zero. No new models. Godot runtime not tested.

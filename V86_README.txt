@@ -1,0 +1,1 @@
+V86: Offline conversion queue; animated road-worker first. Dry run: python tools/batch_prepare_assets.py. With gltf-transform installed: python tools/batch_prepare_assets.py --apply --limit 1. Outputs remain quarantined. No conversion or Godot import completed; npm DNS failed. Original assets preserved.

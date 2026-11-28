@@ -1,0 +1,1 @@
+V49: contact slide projection against walls, lower airborne drag, impact-dependent fall timing. Animated reaction, not physical ragdoll. Godot runtime not tested.

@@ -1,0 +1,1 @@
+V126: missing idle/walk clip fallback, airborne playback recovery. Existing human GLBs declare CC0 1.0 (tevy.dev); no new model added. Godot runtime not tested.

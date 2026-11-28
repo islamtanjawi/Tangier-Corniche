@@ -1,0 +1,1 @@
+V74: procedural cabin seats, dashboard, steering wheel, mirrors and reverse lamps. Existing opaque glazing may obscure cabin; imported vehicle overrides hide these details. No Godot runtime available. Compressed assets retained unchanged.

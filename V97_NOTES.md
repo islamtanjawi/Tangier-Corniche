@@ -1,0 +1,2 @@
+# V97 — humanoid import fallback
+If a clothing variant fails to load or instantiate as Node3D, retry the existing CC0 base human before using the geometric placeholder. Invalid instantiated roots are freed. All seven existing human GLBs retain their original bytes and seven animation names. No new compressed assets were decoded or activated. Godot runtime unavailable; fallback behavior has not been executed in Godot.

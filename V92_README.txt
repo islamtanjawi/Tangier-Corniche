@@ -1,0 +1,1 @@
+V92: NPC sidewalk approach speed now uses a braking-distance cap; blocked detection excludes deliberate low-speed movement. HUD, menu and project version synchronized. Existing human and six variants retained (embedded CC0 metadata, KHR_texture_basisu still required). No new model imported or runtime tested. Offline structural and braking formula checks only.

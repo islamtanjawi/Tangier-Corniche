@@ -1,0 +1,1 @@
+V99: nearest entrance selection; contextual interior prompts; invalidate mission movement history on interior transitions; block checkpoint credit indoors while retaining timed mission countdown. Offline validation 185/185; animation integrity 5/5. Godot runtime unavailable. No new models integrated.

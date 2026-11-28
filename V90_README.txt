@@ -1,0 +1,2 @@
+V90: Save recovery and quality menu consistency.
+Writes a temporary ConfigFile, verifies it parses, copies a readable previous save to backup, then renames temporary to primary. Loads backup if primary fails to parse. Save schema remains 85 for compatibility. Ultra enables TAA; other presets disable it. No new models. Offline structural checks only; Godot runtime unavailable. Back up project before extracting over V89.

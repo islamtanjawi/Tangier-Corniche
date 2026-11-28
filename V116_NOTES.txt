@@ -1,0 +1,1 @@
+V116: acoustic shelter, rainfall independent of wetness, cabin attenuation, preserve accumulated footstep distance during stationary frames. Python reference gain checks: 808. Godot runtime not tested. No new models integrated.

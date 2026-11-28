@@ -1,0 +1,1 @@
+V53: original procedural SUV and wagon meshes, roof rails, four civilian body styles, muted paint palette, height-specific collision boxes. Taxi remains sedan. No external asset license needed for newly generated geometry. Godot runtime unavailable; visual and driving behavior untested.

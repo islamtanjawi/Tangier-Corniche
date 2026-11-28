@@ -1,0 +1,1 @@
+V87: Cancel interrupted pedestrian gestures; prevent stale gesture timer from blocking locomotion after movement. Existing models retained. Converter unavailable; no new model activated. Godot runtime not tested.

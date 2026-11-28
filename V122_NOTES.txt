@@ -1,0 +1,2 @@
+V122 — Twilight lighting
+Street lamps fade with solar altitude and cloud cover; shadows use 44/54 m hysteresis. Sun hidden below horizon. No new models. Godot runtime not available; numerical reference and archive checks only.

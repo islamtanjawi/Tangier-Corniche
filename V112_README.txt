@@ -1,0 +1,1 @@
+V112: camera endpoint sphere overlap checks, bounded inward search, and final smoothed-position validation. If every candidate overlaps, camera collapses to focus; this is not a guaranteed clear position. Godot runtime not tested. No new models imported.

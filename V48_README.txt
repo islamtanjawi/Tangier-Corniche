@@ -1,0 +1,1 @@
+V48: three-ray traffic following, wet-road braking distance, gradual speed targets, heading slowdown. Existing segment routes retained; no traffic lights added. Numerical checks: 24; Godot runtime not tested.

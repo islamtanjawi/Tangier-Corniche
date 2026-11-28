@@ -1,0 +1,1 @@
+V88: round bus-stop poles and bench fasteners; facade shutter slats and hinges on existing selected openings. Procedural decorative geometry, not surveyed architectural details. No new external assets. Godot runtime not available.

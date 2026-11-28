@@ -1,0 +1,1 @@
+V93 cumulative update from V92. Distinct animation crossfade durations for landing, walk/run and stopping; reset gait state and visual tilt when entering/exiting vehicles; reset gait after impact recovery. No new models or conversion. Godot runtime not available; visual quality not verified.

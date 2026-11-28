@@ -1,0 +1,1 @@
+V101: stricter geometry and texture-count checks for conversion, duplicate output guard, Windows pilot launcher. No conversion or Godot runtime test completed. npm registry DNS failed. The pilot requires installed Python, glTF Transform CLI and potentially KTX-Software; outputs remain quarantined. No visual changes.
